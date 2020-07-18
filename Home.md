@@ -9,4 +9,3 @@ BASE URL : EC2Co-EcsEl-MZWWF8VJ5HJB-108490878.ap-northeast-2.elb.amazonaws.com:3
 * [`/bases` - 베이스 전체 리스트 조회](베이스리스트조회)
 * [`/abvs` - 도수별 리스트 조회](도수별리스트조회)
 * [`/flavors` - 맛 리스트 조회](맛리스트조회)
-* [`/banners` - 배너 리스트 조회](배너조회)
