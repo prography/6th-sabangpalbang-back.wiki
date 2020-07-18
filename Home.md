@@ -12,6 +12,6 @@ BASE URL : EC2Co-EcsEl-MZWWF8VJ5HJB-108490878.ap-northeast-2.elb.amazonaws.com:3
 * [`/flavors` - 맛 리스트 조회](맛리스트조회)
 
 #### 유저 관련 (`/users`)
-* [로그인 or 회원가입](로그인-회원가입)
+* [카카오 로그인 or 회원가입](로그인-회원가입)
 * [`/reivews` - 리뷰 작성](리뷰작성)
 * [`/likes` - 즐겨찾기 등록 / 삭제](즐겨찾기등록삭제)
