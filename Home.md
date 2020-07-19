@@ -14,5 +14,6 @@ BASE URL : EC2Co-EcsEl-MZWWF8VJ5HJB-108490878.ap-northeast-2.elb.amazonaws.com:3
 #### 유저 관련 (`/users`)
 * [카카오 로그인 or 회원가입](로그인-회원가입)
 * [`/reviews` - 리뷰 작성](리뷰작성)
+* [`/reviews` - 리뷰 조회](리뷰조회)
 * [`/likes` - 즐겨찾기 등록 / 삭제](즐겨찾기등록삭제)
 * [`/likes` - 즐겨찾기 조회](즐겨찾기조회)
